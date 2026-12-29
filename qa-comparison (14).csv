@@ -1,0 +1,14 @@
+item,from_source,on_dashboard,result
+Accepted,1,1,MATCH
+Rejected,1,1,MATCH
+Average W,120.0,120.0,MATCH
+Peak W,120.0,120.0,MATCH
+Sensors listed,SENSOR-002,SENSOR-002,MATCH
+SENSOR-002 readings,1,1,MATCH
+SENSOR-002 avg W,120.0,120.0,MATCH
+SENSOR-002 min W,120.0,120.0,MATCH
+SENSOR-002 max W,120.0,120.0,MATCH
+SENSOR-002 bar label,120.0,120.0,MATCH
+Latest rows count,1,1,MATCH
+Latest row 1,2026-02-01T01:00:00Z|SENSOR-002|120.0|8.0|closed,2026-02-01T01:00:00Z|SENSOR-002|120.0|8.0|closed,MATCH
+Rejected line numbers,2,2,MATCH

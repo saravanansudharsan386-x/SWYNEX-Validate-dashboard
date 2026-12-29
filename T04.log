@@ -1,0 +1,3 @@
+$ python src/dashboard.py data/practice-data.csv --out output/tests/T04
+dashboard=output/tests/T04/dashboard.html not_fresh=0
+exit code: 0

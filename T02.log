@@ -1,0 +1,6 @@
+$ python src/dashboard.py tests/inputs/synthetic_missing_value.csv --out output/tests/T02
+dashboard=output/tests/T02/dashboard.html not_fresh=1 SENSOR-001=NO VALID DATA
+exit code: 0
+$ python src/qa.py tests/inputs/synthetic_missing_value.csv output/tests/T02/dashboard.html --out output/tests/T02
+checks=13 match=13 mismatch=0
+exit code: 0

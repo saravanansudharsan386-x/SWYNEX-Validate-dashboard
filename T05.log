@@ -1,0 +1,5 @@
+Test setup: changed displayed peak from 497.0 to 479.0 in a copy of the dashboard.
+$ python src/qa.py data/practice-data.csv output/tests/T05/dashboard.html --out output/tests/T05
+MISMATCH Peak W: source=497.0 dashboard=479.0
+checks=57 match=56 mismatch=1
+exit code: 2

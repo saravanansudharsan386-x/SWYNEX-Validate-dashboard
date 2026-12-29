@@ -1,0 +1,3 @@
+$ python src/dashboard.py tests/inputs/synthetic_empty.csv --out output/tests/T02b
+ERROR: input file is empty
+exit code: 1

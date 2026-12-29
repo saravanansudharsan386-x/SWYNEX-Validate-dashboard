@@ -1,0 +1,11 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Displayed values match source,exit 0; mismatch=0,exit 0; checks=57 match=57 mismatch=0,PASS,evidence/T01.log
+T02,Missing value,exit 0; mismatch=0,exit 0; checks=13 match=13 mismatch=0,PASS,evidence/T02.log
+T03,Watts outside limit,exit 0; mismatch=0,exit 0; checks=13 match=13 mismatch=0,PASS,evidence/T03.log
+T02b,Empty input file,exit 1; ERROR: input file is empty,exit 1; ERROR: input file is empty,PASS,evidence/T02b.log
+T04,No stale sensor at latest data time,exit 0; not_fresh=0,exit 0; dashboard=output/tests/T04/dashboard.html not_fresh=0,PASS,evidence/T04.log
+T05,QA catches a wrong displayed value,exit 2; MISMATCH Peak W | mismatch=1,exit 2; MISMATCH Peak W: source=497.0 dashboard=479.0 | checks=57 match=56 mismatch=1,PASS,evidence/T05.log
+T06,Age exactly 8 hours is still fresh,exit 0; not_fresh=0,exit 0; dashboard=output/tests/T06/dashboard.html not_fresh=0,PASS,evidence/T06.log
+T07,Age over 8 hours is stale,exit 0; not_fresh=1 SENSOR-001=STALE,exit 0; dashboard=output/tests/T07/dashboard.html not_fresh=1 SENSOR-001=STALE,PASS,evidence/T07.log
+T08,All sensors stale one day later,exit 0; not_fresh=8,exit 0; dashboard=output/stale-demo/dashboard.html not_fresh=8 SENSOR-001=STALE SENSOR-002=STALE SENSOR-003=STALE SENSOR-004=STALE SENSOR-005=STALE SENSOR-006=STALE SENSOR-007=STALE SENSOR-008=STALE,PASS,evidence/T08.log
+T09,Sensor with only invalid rows,exit 0; SENSOR-001=NO VALID DATA,exit 0; dashboard=output/tests/T09/dashboard.html not_fresh=1 SENSOR-001=NO VALID DATA,PASS,evidence/T09.log

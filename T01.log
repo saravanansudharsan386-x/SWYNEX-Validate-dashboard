@@ -1,0 +1,6 @@
+$ python src/dashboard.py data/practice-data.csv --out output
+dashboard=output/dashboard.html not_fresh=0
+exit code: 0
+$ python src/qa.py data/practice-data.csv output/dashboard.html --out output
+checks=57 match=57 mismatch=0
+exit code: 0

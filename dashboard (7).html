@@ -1,0 +1,11 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Energy dashboard</title>
+<style>body{font-family:sans-serif;margin:24px;max-width:760px}td,th{border:1px solid #ccc;padding:4px 10px}
+table{border-collapse:collapse}.row{display:flex;gap:8px;align-items:center;margin:4px 0}
+.row span{width:100px}i{height:14px;background:#2563eb;display:block}</style></head><body>
+<h1>Energy monitoring (SIMULATED data)</h1>
+<p><b>Accepted:</b> 2 &nbsp; <b>Rejected:</b> 0 &nbsp; <b>Average:</b> 110.0 W &nbsp; <b>Peak:</b> 120.0 W</p>
+<h2>Sensor freshness</h2><p>As of 2026-02-01T08:00:00Z. Stale when older than 8 hours.</p><table><tr><th>Sensor</th><th>Last reading</th><th>Age (hours)</th><th>State</th></tr><tr style="background:#dcfce7"><td>SENSOR-001</td><td>2026-02-01T00:00:00Z</td><td>8.00</td><td>FRESH</td></tr><tr style="background:#dcfce7"><td>SENSOR-002</td><td>2026-02-01T08:00:00Z</td><td>0.00</td><td>FRESH</td></tr></table><h2>Average watts per sensor</h2><div class="row"><span>SENSOR-001</span><i style="width:100.0px"></i>100.0 W</div><div class="row"><span>SENSOR-002</span><i style="width:120.0px"></i>120.0 W</div>
+<h2>Per sensor</h2><table><tr><th>Sensor</th><th>Readings</th><th>Avg W</th><th>Min W</th><th>Max W</th></tr><tr><td>SENSOR-001</td><td>1</td><td>100.0</td><td>100.0</td><td>100.0</td></tr><tr><td>SENSOR-002</td><td>1</td><td>120.0</td><td>120.0</td><td>120.0</td></tr></table>
+<h2>Latest 10 readings</h2><table><tr><th>timestamp</th><th>sensor_id</th><th>watts</th><th>voltage</th><th>status</th></tr><tr><td>2026-02-01T08:00:00Z</td><td>SENSOR-002</td><td>120.0</td><td>8.0</td><td>closed</td></tr><tr><td>2026-02-01T00:00:00Z</td><td>SENSOR-001</td><td>100.0</td><td>9.0</td><td>open</td></tr></table>
+<h2>Rejected rows</h2><p>None</p>
+</body></html>

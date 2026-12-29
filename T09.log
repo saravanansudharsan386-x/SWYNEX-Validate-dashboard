@@ -1,0 +1,3 @@
+$ python src/dashboard.py tests/inputs/synthetic_violation.csv --out output/tests/T09
+dashboard=output/tests/T09/dashboard.html not_fresh=1 SENSOR-001=NO VALID DATA
+exit code: 0
